@@ -1,0 +1,40 @@
+.navigation-mobile {
+  display: none;
+
+  @include respond-to(xm) {
+    position: fixed;
+    inset: 0 0 0 auto;
+    width: 50%;
+    z-index: 5;
+    display: flex;
+    flex-direction: column;
+    gap: toRem(24);
+    align-items: center;
+    padding: toRem(20);
+    margin: 0;
+    background: #fff;
+    overflow-y: auto;
+    -webkit-overflow-scrolling: touch;
+    overscroll-behavior: contain;
+    left: auto;
+    transform: translateX(100%);
+    transition: transform 0.4s ease;
+    pointer-events: none;
+
+    &--active {
+      transform: translateX(0);
+      pointer-events: auto;
+      box-shadow: -12px 0 24px rgba(0, 0, 0, 0.08);
+    }
+
+    > li:first-child {
+      margin-top: 40px;
+      margin-bottom: 40px;
+    }
+  }
+
+  @include respond-to(tablet) {
+    width: 100%;
+    padding: toRem(20) toRem(10);
+  }
+}

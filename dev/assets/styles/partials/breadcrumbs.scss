@@ -1,0 +1,36 @@
+.bred-crumbs-wrap {
+  background-color: #009fe3;
+}
+.breadcrumbs {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  padding: 8px 0;
+}
+
+.breadcrumbs__item {
+  font-size: 16px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: 400;
+  text-transform: capitalize;
+}
+
+.breadcrumbs__link {
+  color: #fff;
+
+  &:hover {
+    text-decoration: underline;
+  }
+}
+
+.breadcrumbs__item--active {
+  color: #fff;
+  font-weight: 700;
+}
+
+.breadcrumb__arrow {
+  color: #fff;
+  font-weight: normal;
+}

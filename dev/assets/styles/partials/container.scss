@@ -1,0 +1,16 @@
+.container {
+  max-width: toRem(1400);
+  padding: toRem(0) toRem(20);
+  margin: 0 auto;
+
+  @include respond-to(md) {
+    padding: toRem(0) toRem(15);
+  }
+
+  @include respond-to(tablet) {
+    padding: toRem(0) toRem(10);
+  }
+  @include respond-to(xs) {
+    padding: toRem(0) toRem(5);
+  }
+}

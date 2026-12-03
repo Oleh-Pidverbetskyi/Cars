@@ -1,0 +1,1 @@
+function l(){const e=document.querySelectorAll("[data-lang]"),n=document.querySelector(".header__lang-current");e.forEach(a=>{a.addEventListener("click",t=>{t.preventDefault();const c=t.target.textContent,r=t.target.dataset.lang;n.textContent=c,localStorage.setItem("selectedLang",r)})})}export{l as default};

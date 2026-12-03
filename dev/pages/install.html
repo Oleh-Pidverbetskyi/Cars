@@ -1,0 +1,505 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <title>Install</title>
+    <meta name="description" content="Main" />
+    <link
+      rel="icon"
+      type="image/webp"
+      href="/assets/images/favicon-32x32.webp"
+    />
+    <link
+      rel="apple-touch-icon"
+      sizes="180x180"
+      href="/assets/images/apple-touch-icon.webp"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-T3c6CoIi6uLrA9TneNEoa7RxnatzjcDSCmG1MXxSR1GAsXEV/Dwwykc2MPK8M2HN"
+      crossorigin="anonymous"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&icon_names=arrow_right_alt"
+    />
+    <link
+      href="https://fonts.googleapis.com/icon?family=Material+Icons+Outlined"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/@splidejs/splide@4.1.4/dist/css/splide.min.css"
+    />
+    <link
+      rel="stylesheet"
+      href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+    />
+    <link rel="stylesheet" href="/assets/styles.css" />
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-C6RzsynM9kWDrMNeT87bh95OGNyZPhcTNXj1NW7RuBCsyN/o0jlpcV8Qyq46cDfL"
+      crossorigin="anonymous"
+    ></script>
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script type="module" src="/assets/scripts/main.js"></script>
+  </head>
+  <body>
+    <header class="header" data-navigation-active>
+      <div class="header__top">
+        <div class="container">
+          <div class="header__top-inner">
+            <a href="tel:0 800 50 50 50" class="header__top-tel-link">
+              <svg
+                width="22"
+                height="22"
+                viewBox="0 0 14 20"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  d="M3.12432 1.23574L4.11157 0.920405C5.03557 0.625238 6.02374 1.10282 6.41974 2.03599L7.20807 3.89499C7.55182 4.70441 7.36116 5.65682 6.73691 6.24899L5.00166 7.89716C5.10891 8.88349 5.43982 9.85424 5.99532 10.8094C6.52317 11.7336 7.23105 12.5424 8.07707 13.1882L10.1634 12.4915C10.9536 12.2284 11.8143 12.5318 12.2992 13.2441L13.4286 14.9032C13.9932 15.7319 13.8915 16.8741 13.1921 17.5762L12.4422 18.3288C11.6961 19.0777 10.6309 19.35 9.64457 19.042C7.31716 18.316 5.17766 16.1609 3.22516 12.5767C1.26991 8.98707 0.580573 5.94007 1.15532 3.4394C1.39732 2.38707 2.14716 1.54832 3.12616 1.23574H3.12432Z"
+                  fill="#009FE3"
+                />
+              </svg>
+              0 800 50 50 50
+            </a>
+            <button class="header__top-btn-call">Замовити дзвінок</button>
+          </div>
+        </div>
+      </div>
+      <div class="container">
+        <div class="header__inner">
+          <a href="/" class="logo"
+            ><img class="logo__img" src="/assets/images/logo.webp"
+          /></a>
+          <nav class="navigation" data-burger>
+            <ul class="navigation__list">
+              <li class="navigation__item">
+                <a class="navigation__link" href="/production">Продукція</a>
+              </li>
+              <li class="navigation__item">
+                <a class="navigation__link" href="/buy">Де придбати</a>
+              </li>
+              <li class="navigation__item">
+                <a class="navigation__link" href="/install">ДЕ ВСТАНОВИТИ</a>
+              </li>
+              <li class="navigation__item">
+                <a class="navigation__link" href="/support">ТЕХ.ПІДТРИМКА</a>
+              </li>
+              <li class="navigation__item">
+                <a class="navigation__link" href="/contacts">КОНТАКТИ</a>
+              </li>
+            </ul>
+          </nav>
+          <div class="header__lang-wrapper">
+            <a
+              href="/"
+              class="header__partner-link header__partner-link-desktop"
+              >СТАТИ ПАРТНЕРОМ</a
+            >
+            <div class="header__lang">
+              <svg
+                width="20"
+                height="20"
+                viewBox="0 0 20 20"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  d="M20 9.93333C19.9778 7.4 19.0222 4.86667 17.0667 2.93333C15.1778 1.04444 12.6667 0 10 0C7.33333 0 4.82222 1.04444 2.93333 2.93333C1 4.86667 0.0222222 7.4 0 9.93333V10.0667C0.0222222 12.6 0.977778 15.1333 2.93333 17.0667C4.82222 18.9556 7.33333 20 10 20C12.6667 20 15.1778 18.9556 17.0667 17.0667C18.9556 15.1778 19.9778 12.6 20 10.0667V9.93333ZM16.6444 15.8889C16.0444 15.3556 15.4 14.9111 14.7111 14.5333C15.0222 13.3333 15.2222 11.9778 15.2667 10.5556H18.8667C18.7556 12.4667 18 14.3556 16.6444 15.8889ZM1.13333 10.5556H4.73333C4.77778 12 4.97778 13.3333 5.28889 14.5333C4.6 14.8889 3.95556 15.3556 3.35556 15.8889C2 14.3556 1.24444 12.4667 1.13333 10.5556ZM3.35556 4.11111C3.95556 4.64444 4.6 5.08889 5.28889 5.46667C4.95556 6.66667 4.77778 8 4.73333 9.44444H1.13333C1.24444 7.53333 2 5.64444 3.35556 4.11111ZM9.44444 5.51111C8.48889 5.44444 7.53333 5.24444 6.62222 4.86667C7.28889 2.91111 8.28889 1.53333 9.44444 1.2V5.51111ZM9.44444 6.62222V9.44444H5.84444C5.88889 8.2 6.04444 7 6.31111 5.93333C7.31111 6.33333 8.37778 6.55556 9.44444 6.62222ZM9.44444 10.5556V13.3778C8.37778 13.4444 7.31111 13.6667 6.31111 14.0667C6.04444 13 5.88889 11.8 5.84444 10.5556H9.44444ZM9.44444 14.4889V18.8C8.28889 18.4667 7.28889 17.0667 6.62222 15.1333C7.53333 14.7556 8.48889 14.5556 9.44444 14.4889ZM10.5556 14.4889C11.5111 14.5556 12.4667 14.7556 13.3778 15.1333C12.7111 17.0889 11.7111 18.4667 10.5556 18.8V14.4889ZM10.5556 13.3778V10.5556H14.1556C14.1111 11.8 13.9556 13 13.6889 14.0667C12.6889 13.6667 11.6222 13.4444 10.5556 13.3778ZM10.5556 9.44444V6.62222C11.6222 6.55556 12.6889 6.33333 13.6889 5.93333C13.9556 7 14.1111 8.2 14.1556 9.44444H10.5556ZM10.5556 5.51111V1.2C11.7111 1.53333 12.7111 2.93333 13.3778 4.86667C12.4667 5.24444 11.5111 5.44444 10.5556 5.51111ZM12.8889 1.6C13.9778 1.97778 14.9778 2.55556 15.8667 3.33333C15.4 3.73333 14.9111 4.08889 14.4 4.37778C14 3.26667 13.4889 2.31111 12.8889 1.6ZM5.62222 4.37778C5.11111 4.08889 4.6 3.73333 4.15556 3.33333C5.04444 2.55556 6.04444 1.97778 7.13333 1.6C6.51111 2.31111 6 3.26667 5.62222 4.37778ZM5.62222 15.6222C6.02222 16.7333 6.53333 17.6667 7.11111 18.4C6.02222 18.0222 5.02222 17.4444 4.13333 16.6667C4.6 16.2667 5.08889 15.9111 5.62222 15.6222ZM14.3778 15.6222C14.8889 15.9111 15.4 16.2667 15.8444 16.6667C14.9556 17.4444 13.9556 18.0222 12.8667 18.4C13.4889 17.6889 14 16.7333 14.3778 15.6222ZM15.2667 9.44444C15.2222 8 15.0444 6.66667 14.7111 5.46667C15.4 5.11111 16.0444 4.64444 16.6444 4.11111C18 5.64444 18.7333 7.53333 18.8667 9.44444H15.2667Z"
+                  fill="black"
+                />
+              </svg>
+              <div class="dropdown">
+                <button
+                  class="btn dropdown-toggle header__lang-btn"
+                  type="button"
+                  data-bs-toggle="dropdown"
+                  aria-expanded="false"
+                >
+                  <span class="header__lang-current">UKR</span>
+                </button>
+                <ul class="dropdown-menu header__lang-menu">
+                  <li>
+                    <a class="dropdown-item" href="#" data-lang="uk">UKR</a>
+                  </li>
+                  <li>
+                    <a class="dropdown-item" href="#" data-lang="en">ENG</a>
+                  </li>
+                  <li>
+                    <a class="dropdown-item" href="#" data-lang="pt">POR</a>
+                  </li>
+                </ul>
+              </div>
+            </div>
+            <input
+              class="burger burger--checkbox"
+              id="burger"
+              type="checkbox"
+              data-burger
+            />
+            <label class="burger__btn burger__btn--position" for="burger"
+              ><span class="burger__btn--off"></span
+            ></label>
+          </div>
+          <ul class="navigation__list navigation-mobile">
+            <li class="navigation__item">
+              <a href="/" class="logo"
+                ><img class="logo__img" src="/assets/images/logo.webp"
+              /></a>
+            </li>
+            <li class="navigation__item">
+              <a class="navigation__link" href="/">Головна</a>
+            </li>
+            <li class="navigation__item">
+              <a class="navigation__link" href="/production">Продукція</a>
+            </li>
+            <li class="navigation__item">
+              <a class="navigation__link" href="/buy">Де придбати</a>
+            </li>
+            <li class="navigation__item">
+              <a class="navigation__link" href="/install">ДЕ ВСТАНОВИТИ</a>
+            </li>
+            <li class="navigation__item">
+              <a class="navigation__link" href="/support">ТЕХ.ПІДТРИМКА</a>
+            </li>
+            <li class="navigation__item">
+              <a class="navigation__link" href="/contacts">КОНТАКТИ</a>
+            </li>
+            <li class="navigation__item">
+              <div class="header__lang-wrapper header__lang-wrapper-mobile">
+                <a
+                  href="/"
+                  class="header__partner-link header__partner-link-mobile"
+                  >СТАТИ ПАРТНЕРОМ</a
+                >
+                <div class="header__lang">
+                  <svg
+                    width="20"
+                    height="20"
+                    viewBox="0 0 20 20"
+                    fill="none"
+                    xmlns="http://www.w3.org/2000/svg"
+                  >
+                    <path
+                      d="M20 9.93333C19.9778 7.4 19.0222 4.86667 17.0667 2.93333C15.1778 1.04444 12.6667 0 10 0C7.33333 0 4.82222 1.04444 2.93333 2.93333C1 4.86667 0.0222222 7.4 0 9.93333V10.0667C0.0222222 12.6 0.977778 15.1333 2.93333 17.0667C4.82222 18.9556 7.33333 20 10 20C12.6667 20 15.1778 18.9556 17.0667 17.0667C18.9556 15.1778 19.9778 12.6 20 10.0667V9.93333ZM16.6444 15.8889C16.0444 15.3556 15.4 14.9111 14.7111 14.5333C15.0222 13.3333 15.2222 11.9778 15.2667 10.5556H18.8667C18.7556 12.4667 18 14.3556 16.6444 15.8889ZM1.13333 10.5556H4.73333C4.77778 12 4.97778 13.3333 5.28889 14.5333C4.6 14.8889 3.95556 15.3556 3.35556 15.8889C2 14.3556 1.24444 12.4667 1.13333 10.5556ZM3.35556 4.11111C3.95556 4.64444 4.6 5.08889 5.28889 5.46667C4.95556 6.66667 4.77778 8 4.73333 9.44444H1.13333C1.24444 7.53333 2 5.64444 3.35556 4.11111ZM9.44444 5.51111C8.48889 5.44444 7.53333 5.24444 6.62222 4.86667C7.28889 2.91111 8.28889 1.53333 9.44444 1.2V5.51111ZM9.44444 6.62222V9.44444H5.84444C5.88889 8.2 6.04444 7 6.31111 5.93333C7.31111 6.33333 8.37778 6.55556 9.44444 6.62222ZM9.44444 10.5556V13.3778C8.37778 13.4444 7.31111 13.6667 6.31111 14.0667C6.04444 13 5.88889 11.8 5.84444 10.5556H9.44444ZM9.44444 14.4889V18.8C8.28889 18.4667 7.28889 17.0667 6.62222 15.1333C7.53333 14.7556 8.48889 14.5556 9.44444 14.4889ZM10.5556 14.4889C11.5111 14.5556 12.4667 14.7556 13.3778 15.1333C12.7111 17.0889 11.7111 18.4667 10.5556 18.8V14.4889ZM10.5556 13.3778V10.5556H14.1556C14.1111 11.8 13.9556 13 13.6889 14.0667C12.6889 13.6667 11.6222 13.4444 10.5556 13.3778ZM10.5556 9.44444V6.62222C11.6222 6.55556 12.6889 6.33333 13.6889 5.93333C13.9556 7 14.1111 8.2 14.1556 9.44444H10.5556ZM10.5556 5.51111V1.2C11.7111 1.53333 12.7111 2.93333 13.3778 4.86667C12.4667 5.24444 11.5111 5.44444 10.5556 5.51111ZM12.8889 1.6C13.9778 1.97778 14.9778 2.55556 15.8667 3.33333C15.4 3.73333 14.9111 4.08889 14.4 4.37778C14 3.26667 13.4889 2.31111 12.8889 1.6ZM5.62222 4.37778C5.11111 4.08889 4.6 3.73333 4.15556 3.33333C5.04444 2.55556 6.04444 1.97778 7.13333 1.6C6.51111 2.31111 6 3.26667 5.62222 4.37778ZM5.62222 15.6222C6.02222 16.7333 6.53333 17.6667 7.11111 18.4C6.02222 18.0222 5.02222 17.4444 4.13333 16.6667C4.6 16.2667 5.08889 15.9111 5.62222 15.6222ZM14.3778 15.6222C14.8889 15.9111 15.4 16.2667 15.8444 16.6667C14.9556 17.4444 13.9556 18.0222 12.8667 18.4C13.4889 17.6889 14 16.7333 14.3778 15.6222ZM15.2667 9.44444C15.2222 8 15.0444 6.66667 14.7111 5.46667C15.4 5.11111 16.0444 4.64444 16.6444 4.11111C18 5.64444 18.7333 7.53333 18.8667 9.44444H15.2667Z"
+                      fill="black"
+                    />
+                  </svg>
+                  <div class="dropdown">
+                    <button
+                      class="btn dropdown-toggle header__lang-btn"
+                      type="button"
+                      data-bs-toggle="dropdown"
+                      aria-expanded="false"
+                    >
+                      <span class="header__lang-current">UKR</span>
+                    </button>
+                    <ul class="dropdown-menu header__lang-menu">
+                      <li>
+                        <a class="dropdown-item" href="#" data-lang="uk">UKR</a>
+                      </li>
+                      <li>
+                        <a class="dropdown-item" href="#" data-lang="en">ENG</a>
+                      </li>
+                      <li>
+                        <a class="dropdown-item" href="#" data-lang="pt">POR</a>
+                      </li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </header>
+    <main class="main">
+      <section class="head install-head">
+        <div class="container">
+          <h2 class="general__title production__title">ДЕ ВСТАНОВИТИ</h2>
+        </div>
+      </section>
+      <section class="buy-body">
+        <div class="container">
+          <h4 class="production__aside-title buy__aside-title">
+            ЗНАЙТИ ІНСТАЛЯЦІЙНИЙ ЦЕНТР
+          </h4>
+          <section class="install">
+            <div class="locations">
+              <div class="locations__filter">
+                <select
+                  class="locations__select"
+                  id="regionSelect"
+                  name="region"
+                >
+                  <option value="">м.Київ</option>
+                  <option value="kyiv">м.Київ</option>
+                  <option value="lviv">Львів</option>
+                  <option value="odesa">Одеса</option>
+                </select>
+              </div>
+              <div class="locations__wrapper">
+                <ul class="locations__list">
+                  <li class="locations__item">
+                    <div class="locations__info">
+                      <h5 class="locations__city">м. Київ</h5>
+                      <p class="locations__address">
+                        «Колеса на Подолі»,<br />
+                        вул. Набережно-Лугова,29
+                      </p>
+                      <a href="tel:+380443930600" class="locations__phone"
+                        >+380(44) 393-06-00</a
+                      >
+                    </div>
+                    <button
+                      class="locations__map-btn"
+                      data-lat="50.4862"
+                      data-lng="30.4970"
+                      data-title="м. Київ"
+                      data-address="«Колеса на Подолі», вул. Набережно-Лугова,29"
+                    >
+                      <svg
+                        width="20"
+                        height="26"
+                        viewBox="0 0 20 26"
+                        fill="none"
+                      >
+                        <path
+                          d="M10 0C4.48 0 0 4.48 0 10C0 17.5 10 26 10 26C10 26 20 17.5 20 10C20 4.48 15.52 0 10 0ZM10 13.5C8.07 13.5 6.5 11.93 6.5 10C6.5 8.07 8.07 6.5 10 6.5C11.93 6.5 13.5 8.07 13.5 10C13.5 11.93 11.93 13.5 10 13.5Z"
+                          fill="#009FE3"
+                        />
+                      </svg>
+                    </button>
+                  </li>
+
+                  <li class="locations__item">
+                    <div class="locations__info">
+                      <h5 class="locations__city">м. Київ</h5>
+                      <p class="locations__address">
+                        ORANGE AUTO ELECTRIC,<br />
+                        вул. Робітнича, 2а
+                      </p>
+                      <a href="tel:+380987500868" class="locations__phone"
+                        >+380(98) 750-08-68</a
+                      >
+                    </div>
+                    <button
+                      class="locations__map-btn"
+                      data-lat="50.4024"
+                      data-lng="30.6126"
+                      data-title="м. Київ"
+                      data-address="ORANGE AUTO ELECTRIC, вул. Робітнича, 2а"
+                    >
+                      <svg
+                        width="20"
+                        height="26"
+                        viewBox="0 0 20 26"
+                        fill="none"
+                      >
+                        <path
+                          d="M10 0C4.48 0 0 4.48 0 10C0 17.5 10 26 10 26C10 26 20 17.5 20 10C20 4.48 15.52 0 10 0ZM10 13.5C8.07 13.5 6.5 11.93 6.5 10C6.5 8.07 8.07 6.5 10 6.5C11.93 6.5 13.5 8.07 13.5 10C13.5 11.93 11.93 13.5 10 13.5Z"
+                          fill="#009FE3"
+                        />
+                      </svg>
+                    </button>
+                  </li>
+
+                  <li class="locations__item">
+                    <div class="locations__info">
+                      <h5 class="locations__city">м. Бровари</h5>
+                      <p class="locations__address">
+                        Top-Auto, <br />
+                        вул. Автозаводська, 18
+                      </p>
+                      <a href="tel:+380932827373" class="locations__phone"
+                        >+380(93) 282-73-73</a
+                      >
+                    </div>
+                    <button
+                      class="locations__map-btn"
+                      data-lat="50.5116"
+                      data-lng="30.7943"
+                      data-title="м. Бровари"
+                      data-address="Top-Auto, вул. Автозаводська, 18"
+                    >
+                      <svg
+                        width="20"
+                        height="26"
+                        viewBox="0 0 20 26"
+                        fill="none"
+                      >
+                        <path
+                          d="M10 0C4.48 0 0 4.48 0 10C0 17.5 10 26 10 26C10 26 20 17.5 20 10C20 4.48 15.52 0 10 0ZM10 13.5C8.07 13.5 6.5 11.93 6.5 10C6.5 8.07 8.07 6.5 10 6.5C11.93 6.5 13.5 8.07 13.5 10C13.5 11.93 11.93 13.5 10 13.5Z"
+                          fill="#009FE3"
+                        />
+                      </svg>
+                    </button>
+                  </li>
+                </ul>
+                <p class="loaction-attention">
+                  Щоб відкрити місцезнаходження - натисніть на синій пін
+                </p>
+                <div class="locations__map-container">
+                  <div id="map"></div>
+                </div>
+              </div>
+            </div>
+          </section>
+        </div>
+      </section>
+    </main>
+    <footer class="footer">
+      <div class="container">
+        <a href="/" class="logo"
+          ><img
+            class="logo__img footer__logo-img"
+            src="/assets/images/footer_logo.webp"
+        /></a>
+        <div class="footer__inner">
+          <nav class="footer__nav">
+            <ul class="footer__menu">
+              <li class="footer__menu-item">
+                <a href="/" class="footer__menu-link">ПРО КОМПАНІЮ</a>
+              </li>
+              <li class="footer__menu-item">
+                <a href="/production" class="footer__menu-link">ПРОДУКЦІЯ</a>
+              </li>
+              <li class="footer__menu-item">
+                <a href="/buy" class="footer__menu-link">ДЕ ПРИДБАТИ</a>
+              </li>
+              <li class="footer__menu-item">
+                <a href="/install" class="footer__menu-link">ДЕ ВСТАНОВИТИ</a>
+              </li>
+              <li class="footer__menu-item">
+                <a href="/support" class="footer__menu-link">ТЕХ.ПІДТРИМКА</a>
+              </li>
+            </ul>
+          </nav>
+          <div class="footer__contacts">
+            <h4 class="footer__contacts-title">Контакти</h4>
+            <ul class="footer__contacts-list">
+              <li class="footer__contacts-item">
+                <span class="footer__contacts-text">Україна</span>
+                <a href="tel:0 800 50 50 50" class="footer__contacts-link"
+                  >(067) 322 44 33
+                </a>
+              </li>
+              <li class="footer__contacts-item">
+                <span class="footer__contacts-text">Київ, 03057</span>
+                <a href="tel:0 800 50 50 50" class="footer__contacts-link">
+                  (063) 322 44 33
+                </a>
+              </li>
+              <li class="footer__contacts-item">
+                <span class="footer__contacts-text"
+                  >вул. Вадима Гетьмана 1Б</span
+                >
+                <a href="tel:0 800 50 50 50" class="footer__contacts-link">
+                  (050) 322 44 33</a
+                >
+              </li>
+            </ul>
+          </div>
+          <div class="social">
+            <div class="social__title">Ми в соціальних мережах</div>
+            <ul class="social__list">
+              <li class="social__item">
+                <a href="/" class="social__link">
+                  <img
+                    src="/assets/images/facebook.webp"
+                    alt="facebook icon"
+                    class="social__link-img"
+                  />
+                </a>
+              </li>
+              <li class="social__item">
+                <a href="/" class="social__link">
+                  <img
+                    src="/assets/images/instagram.webp"
+                    alt="instagram icon"
+                    class="social__link-img"
+                  />
+                </a>
+              </li>
+              <li class="social__item">
+                <a href="/" class="social__link">
+                  <img
+                    src="/assets/images/youtube.webp"
+                    alt="youtube icon"
+                    class="social__link-img"
+                  />
+                </a>
+              </li>
+              <li class="social__item">
+                <a href="/" class="social__link">
+                  <img
+                    src="/assets/images/telegram.webp"
+                    alt="telegram icon"
+                    class="social__link-img"
+                  />
+                </a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </footer>
+    <div class="call-modal" id="callModal" aria-hidden="true">
+      <div class="call-modal__overlay" data-close></div>
+
+      <div
+        class="call-modal__dialog"
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="callModalTitle"
+      >
+        <button
+          class="call-modal__close"
+          type="button"
+          aria-label="Закрити"
+          data-close
+        >
+          &times;
+        </button>
+
+        <h3 class="call-modal__title" id="callModalTitle">Замовити дзвінок</h3>
+        <p class="call-modal__subtitle">
+          Залиште контакти — ми зв’яжемося з вами найближчим часом
+        </p>
+
+        <form class="call-modal__form" novalidate>
+          <label class="call-modal__field">
+            <span>Ваше ім’я</span>
+            <input type="text" name="name" placeholder="Ім’я" required />
+          </label>
+
+          <label class="call-modal__field">
+            <span>Телефон</span>
+            <input
+              type="tel"
+              name="phone"
+              placeholder="+380 __ ___ __ __"
+              required
+            />
+          </label>
+
+          <label class="call-modal__checkbox">
+            <input type="checkbox" name="consent" required />
+            <span>Погоджуюсь на обробку персональних даних</span>
+          </label>
+
+          <button class="call-modal__submit" type="submit">Відправити</button>
+          <div class="call-modal__note">
+            Або зателефонуйте нам: <b>0 800 50 50 50</b>
+          </div>
+        </form>
+      </div>
+    </div>
+  </body>
+</html>

@@ -1,0 +1,32 @@
+.general {
+  padding: 300px 0 200px;
+  background: url(../assets/images/main-bg.webp) center/cover no-repeat;
+}
+
+.general__inner {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.general__title {
+  font-weight: 700;
+  color: $color-title-primary;
+  max-width: 660px;
+  text-transform: uppercase;
+  text-align: center;
+  letter-spacing: 1px;
+  text-shadow: 5px 10px 16px rgba(0, 0, 0, 0.75);
+
+  @include clamp(font-size, 30px, 50px, 320px, 1400px);
+}
+.general__subtitle {
+  font-weight: 600;
+  color: $color-title-primary;
+  max-width: 660px;
+  text-align: center;
+  letter-spacing: 1px;
+  @include clamp(font-size, 20px, 22px, 320px, 1400px);
+}

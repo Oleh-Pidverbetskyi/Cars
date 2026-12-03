@@ -1,0 +1,33 @@
+.navigation {
+  @include respond-to(xm) {
+    display: none;
+  }
+}
+.navigation__list {
+  display: flex;
+  align-items: center;
+  column-gap: 35px;
+  margin-top: 32px;
+}
+
+.navigation__link {
+  font-size: 14px;
+  font-weight: 700;
+  text-transform: uppercase;
+  color: $color-text-primary;
+  background: linear-gradient($color-primary, $color-primary);
+  background-repeat: no-repeat;
+  background-position: center bottom;
+  background-size: 0% 7%;
+  padding-bottom: 4px;
+  max-width: max-content;
+  transition: all 0.3s;
+  padding-bottom: 19px;
+}
+.navigation__link:hover {
+  background-size: 100% 10%;
+}
+
+.navigation__link-active {
+  background-size: 100% 10%;
+}

@@ -1,0 +1,29 @@
+{
+  "name": "manarify_project_17",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "deploy": "npm run build && node deploy.js",
+    "deploy:gh": "GH_PAGES=true npm run build && node -e \"require('fs').copyFileSync('src/pages/main.html', 'src/index.html')\" && gh-pages -d src"
+  },
+  "devDependencies": {
+    "fast-glob": "^3.3.3",
+    "gh-pages": "^6.3.0",
+    "postcss": "^8.5.6",
+    "postcss-pxtorem": "^6.1.0",
+    "sass": "^1.89.2",
+    "sass-embedded": "^1.89.2",
+    "sharp": "^0.34.3",
+    "vite": "^7.0.4",
+    "vite-plugin-static-copy": "^3.1.1",
+    "vite-plugin-webp-compress": "^1.1.4"
+  },
+  "dependencies": {
+    "basic-ftp": "^5.0.5",
+    "dotenv": "^17.2.1"
+  }
+}

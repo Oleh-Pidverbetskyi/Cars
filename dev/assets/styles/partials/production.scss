@@ -1,0 +1,339 @@
+.production-head {
+  background: url(../assets/images/bg-production.webp) center/cover no-repeat;
+}
+
+.production {
+  padding: 48px 0;
+
+  @include respond-to(md) {
+    padding: 36px 0;
+  }
+
+  @include respond-to(sm) {
+    padding: 24px 0;
+  }
+}
+
+.production__title {
+  text-align: left;
+}
+
+.production__inner {
+  display: grid;
+  grid-template-columns: 1fr 3fr;
+  gap: 20px;
+
+  @include respond-to(lg) {
+    grid-template-columns: 280px 1fr;
+    gap: 16px;
+  }
+
+  @include respond-to(md) {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+}
+
+.production__aside {
+  @include respond-to(md) {
+    position: sticky;
+    top: 80px;
+    z-index: 10;
+  }
+
+  @include respond-to(sm) {
+    position: static;
+  }
+}
+
+.production__aside-title {
+  padding: 11px 22px 9px 22px;
+  background-color: $color-primary;
+  text-transform: uppercase;
+  font-weight: 700;
+  color: $white;
+  font-size: 20px;
+
+  @include respond-to(md) {
+    font-size: 18px;
+    padding: 10px 18px 8px 18px;
+  }
+
+  @include respond-to(sm) {
+    font-size: 16px;
+    padding: 8px 16px;
+  }
+}
+
+// Accordion
+.aside__accordion {
+  .accordion-item {
+    background: $white;
+    border: none;
+    border-radius: 0;
+    overflow: hidden;
+  }
+
+  .accordion-button {
+    font-weight: 700;
+    color: #000;
+    padding: 12px 14px 12px 30px;
+    border: none;
+    border-radius: 0;
+    text-transform: uppercase;
+    font-size: 16px;
+
+    @include respond-to(md) {
+      font-size: 15px;
+      padding: 10px 12px 10px 24px;
+    }
+
+    @include respond-to(sm) {
+      font-size: 14px;
+      padding: 8px 10px 8px 20px;
+    }
+
+    @include respond-to(xs) {
+      font-size: 13px;
+    }
+
+    &:not(.collapsed) {
+      background: rgba($color-primary, 0.08);
+      box-shadow: inset 0 0 0 1px rgba($color-primary, 0.25);
+      color: #000;
+    }
+
+    &:focus {
+      box-shadow: 0 0 0 2px rgba($color-primary, 0.4);
+      outline: none;
+    }
+  }
+
+  .accordion-body {
+    color: rgb(0, 0, 27);
+    line-height: 1.6;
+    padding: 8px 0 12px 0;
+
+    @include respond-to(sm) {
+      padding: 6px 0 10px 0;
+    }
+  }
+}
+
+.acordion-body__item {
+  padding-left: 45px;
+
+  @include respond-to(md) {
+    padding-left: 35px;
+  }
+
+  @include respond-to(sm) {
+    padding-left: 30px;
+  }
+}
+
+.acordion-body__link {
+  font-size: 16px;
+  transition: color 0.3s;
+
+  @include respond-to(md) {
+    font-size: 15px;
+  }
+
+  @include respond-to(sm) {
+    font-size: 14px;
+  }
+
+  @include respond-to(xs) {
+    font-size: 13px;
+  }
+
+  &:hover {
+    color: $color-primary;
+  }
+}
+
+.production__aside-list {
+  display: flex;
+  flex-direction: column;
+}
+
+.production__aside-link {
+  display: block;
+  font-weight: 700;
+  color: #000;
+  padding: 12px 14px 12px 30px;
+  border-radius: 0;
+  text-transform: uppercase;
+  transition: all 0.3s;
+  font-size: 16px;
+
+  @include respond-to(md) {
+    font-size: 15px;
+    padding: 10px 12px 10px 24px;
+  }
+
+  @include respond-to(sm) {
+    font-size: 14px;
+    padding: 8px 10px 8px 20px;
+  }
+
+  @include respond-to(xs) {
+    font-size: 13px;
+  }
+
+  &:hover {
+    color: $color-primary;
+    background: rgba($color-primary, 0.05);
+  }
+}
+
+// Products list
+.production__list {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+
+  @include respond-to(lg) {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 16px;
+  }
+
+  @include respond-to(tablet) {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+  }
+
+  @include respond-to(sm) {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+}
+
+.production__item {
+  padding: 20px 40px;
+  background-color: #f5f5f5;
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.3s, box-shadow 0.3s;
+
+  @include respond-to(lg) {
+    padding: 18px 28px;
+  }
+
+  @include respond-to(md) {
+    padding: 16px 24px;
+  }
+
+  @include respond-to(sm) {
+    padding: 16px 20px;
+  }
+
+  @include respond-to(xs) {
+    padding: 12px 16px;
+  }
+
+  &:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1);
+  }
+}
+
+.production__img {
+  width: 100%;
+  aspect-ratio: 1;
+  object-fit: contain;
+  margin-bottom: 12px;
+
+  @include respond-to(sm) {
+    margin-bottom: 10px;
+  }
+}
+
+.production__name {
+  font-size: 20px;
+  font-weight: 700;
+  color: $color-primary;
+  text-align: center;
+  text-transform: uppercase;
+  margin-bottom: 8px;
+
+  @include respond-to(md) {
+    font-size: 18px;
+  }
+
+  @include respond-to(sm) {
+    font-size: 16px;
+  }
+
+  @include respond-to(xs) {
+    font-size: 15px;
+  }
+}
+
+.production__text {
+  text-align: center;
+  font-size: 14px;
+  color: #000;
+  margin-bottom: 22px;
+  flex: 1;
+  line-height: 1.4;
+
+  @include respond-to(md) {
+    font-size: 13px;
+    margin-bottom: 18px;
+  }
+
+  @include respond-to(sm) {
+    font-size: 12px;
+    margin-bottom: 16px;
+  }
+}
+
+.production__price {
+  font-size: 20px;
+  font-weight: 700;
+  color: #000;
+  text-align: center;
+  margin-bottom: 22px;
+
+  @include respond-to(md) {
+    font-size: 18px;
+    margin-bottom: 18px;
+  }
+
+  @include respond-to(sm) {
+    font-size: 16px;
+    margin-bottom: 16px;
+  }
+
+  @include respond-to(xs) {
+    font-size: 15px;
+  }
+}
+
+.production__btn-buy {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-transform: uppercase;
+  padding: 12px 0;
+  width: 100%;
+  font-size: 20px;
+  font-weight: 700;
+
+  @include respond-to(md) {
+    font-size: 18px;
+    padding: 10px 0;
+  }
+
+  @include respond-to(sm) {
+    font-size: 16px;
+    padding: 10px 0;
+  }
+
+  @include respond-to(xs) {
+    font-size: 14px;
+    padding: 8px 0;
+  }
+}

@@ -1,0 +1,6 @@
+@use "sass:math";
+
+@function toRem($px, $base: 16) {
+  $factor: math.div($px, $base);
+  @return $factor * 1rem;
+}

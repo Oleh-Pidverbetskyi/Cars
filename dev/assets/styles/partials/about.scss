@@ -1,0 +1,19 @@
+.about {
+  padding: 65px 0px;
+  background-color: $color-primary;
+}
+
+.about__title {
+  color: $color-title-primary;
+  margin-bottom: 27px;
+  text-transform: uppercase;
+}
+
+.about__text {
+  font-size: 16px;
+  line-height: 28px;
+  max-width: 884px;
+  margin: 0 auto;
+  color: $color-title-primary;
+  text-align: center;
+}

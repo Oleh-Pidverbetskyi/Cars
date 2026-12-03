@@ -1,0 +1,30 @@
+@use "sass:map";
+@use "sass:math";
+
+@mixin clamp($property, $min, $max, $min-vw, $max-vw) {
+  $slope: math.div($max - $min, $max-vw - $min-vw) * 100;
+  $intercept: $min - math.div($slope * $min-vw, 100);
+
+  #{$property}: clamp($min, calc(#{$slope}vw + #{$intercept}), $max);
+}
+
+@mixin link-hover($color: #ff404a) {
+  &:hover {
+    color: $color;
+  }
+}
+
+@mixin line-clamp($lines: 3) {
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: $lines;
+  overflow: hidden;
+
+  // ==== Firefox 68+ (новий стандартний синтаксис) ====
+  @supports (line-clamp: 1) and (block-overflow: ellipsis) {
+    display: block; // Firefox не розуміє -webkit-box
+    line-clamp: $lines;
+    block-overflow: ellipsis;
+    overflow: hidden;
+  }
+}

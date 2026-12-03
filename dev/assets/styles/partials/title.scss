@@ -1,0 +1,30 @@
+.title {
+  font-size: 35px;
+  font-weight: 700;
+  text-align: center;
+  @include clamp(font-size, 24px, 35px, 320px, 1400px);
+}
+
+.standart-text {
+  font-size: 16px;
+  font-weight: 400;
+}
+.blue-link {
+  background-color: $color-primary;
+  font-weight: 700;
+  font-size: 20px;
+  line-height: 20px;
+  color: #fff;
+  border-radius: 5px;
+  border: 1px solid transparent;
+  transition: background-color 0.3s, color 0.3s, border 0.3s;
+  &:hover {
+    background-color: #fff;
+    border: 1px solid $color-primary;
+    color: $color-primary;
+  }
+}
+
+.head {
+  padding: 124px 0;
+}

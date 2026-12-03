@@ -1,0 +1,190 @@
+// Tokens (вже є у тебе)
+// $blue-500: #009fe3;
+// $black: #000;
+// $white: #fff;
+// $gray-300: #d9d9d9;
+// $color-primary: $blue-500;
+// $color-text-primary: $black;
+// $color-title-primary: $white;
+// $header-top-bg: $gray-300;
+
+// Заборона скролу тіла коли модалка відкрита
+.body--locked {
+  overflow: hidden;
+}
+
+// POPUP
+.call-modal {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  display: grid;
+  place-items: center;
+  pointer-events: none; // прихована за замовчуванням
+  opacity: 0;
+  transition: opacity 0.2s ease;
+
+  &.is-open {
+    pointer-events: auto;
+    opacity: 1;
+  }
+}
+
+.call-modal__overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.45);
+  backdrop-filter: blur(2px);
+  animation: modalFade 0.2s ease both;
+}
+
+.call-modal__dialog {
+  position: relative;
+  width: min(560px, calc(100% - 32px));
+  border-radius: 16px;
+  padding: 24px 20px;
+  background: linear-gradient(
+    180deg,
+    rgba($gray-300, 0.35) 0%,
+    rgba($white, 1) 60%
+  );
+  box-shadow: 0 12px 36px rgba(0, 0, 0, 0.18);
+  border: 1px solid rgba($gray-300, 0.8);
+  color: $color-text-primary;
+  animation: modalPop 0.22s cubic-bezier(0.2, 0.8, 0.2, 1) both;
+
+  @media (min-width: 480px) {
+    padding: 28px 28px;
+  }
+}
+
+.call-modal__close {
+  position: absolute;
+  inset-inline-end: 10px;
+  top: 10px;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  border: 1px solid rgba($gray-300, 0.9);
+  background: $white;
+  color: $color-text-primary;
+  font-size: 22px;
+  line-height: 0;
+  display: grid;
+  place-items: center;
+  cursor: pointer;
+  transition: transform 0.15s ease, background-color 0.2s ease,
+    border-color 0.2s ease;
+
+  &:hover {
+    transform: rotate(90deg) scale(1.05);
+    border-color: $color-primary;
+  }
+}
+
+.call-modal__title {
+  margin: 0 40px 6px 0;
+  font-size: 22px;
+  font-weight: 700;
+  color: $color-text-primary;
+
+  @media (min-width: 480px) {
+    font-size: 24px;
+  }
+}
+
+.call-modal__subtitle {
+  margin: 0 0 16px 0;
+  color: rgba($black, 0.7);
+  font-size: 14px;
+}
+
+.call-modal__form {
+  display: grid;
+  gap: 12px;
+}
+
+.call-modal__field {
+  display: grid;
+  gap: 6px;
+
+  span {
+    font-size: 13px;
+    color: rgba($black, 0.75);
+  }
+
+  input {
+    height: 44px;
+    padding: 0 12px;
+    border-radius: 10px;
+    border: 1px solid rgba($gray-300, 0.9);
+    background: $white;
+    color: $black;
+    outline: none;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+
+    &:focus {
+      border-color: $color-primary;
+      box-shadow: 0 0 0 3px rgba($color-primary, 0.15);
+    }
+  }
+}
+
+.call-modal__checkbox {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+  color: rgba($black, 0.8);
+
+  input {
+    width: 16px;
+    height: 16px;
+    accent-color: $color-primary;
+  }
+}
+
+.call-modal__submit {
+  height: 46px;
+  border-radius: 12px;
+  background: $color-primary;
+  color: $white;
+  border: none;
+  font-weight: 700;
+  cursor: pointer;
+  transition: transform 0.08s ease, box-shadow 0.2s ease, background 0.2s ease;
+
+  &:hover {
+    box-shadow: 0 6px 18px rgba($color-primary, 0.35);
+  }
+  &:active {
+    transform: translateY(1px);
+  }
+}
+
+.call-modal__note {
+  font-size: 12px;
+  color: rgba($black, 0.65);
+  text-align: center;
+  margin-top: 6px;
+}
+
+// Анімації
+@keyframes modalPop {
+  0% {
+    transform: translateY(8px) scale(0.98);
+    opacity: 0;
+  }
+  100% {
+    transform: translateY(0) scale(1);
+    opacity: 1;
+  }
+}
+@keyframes modalFade {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}

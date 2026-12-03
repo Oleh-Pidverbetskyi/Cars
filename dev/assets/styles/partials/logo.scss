@@ -1,0 +1,12 @@
+.logo {
+  &__img {
+    width: 200px;
+    height: 40px;
+    object-fit: cover;
+
+    @include respond-to(sm) {
+      width: 170px;
+      height: auto;
+    }
+  }
+}

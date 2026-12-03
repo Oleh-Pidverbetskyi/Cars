@@ -1,0 +1,296 @@
+.footer {
+  padding: 24px 0 72px 0;
+  background-color: #353535;
+
+  @include respond-to(md) {
+    padding: 20px 0 50px 0;
+  }
+
+  @include respond-to(sm) {
+    padding: 16px 0 40px 0;
+  }
+}
+
+.footer__logo-img {
+  width: 200px;
+  height: 45px;
+  object-fit: contain;
+
+  @include respond-to(sm) {
+    width: 160px;
+    height: 36px;
+  }
+
+  @include respond-to(xs) {
+    width: 140px;
+    height: 32px;
+  }
+}
+
+.footer__inner {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  margin-top: 36px;
+  gap: 32px;
+
+  @include respond-to(md) {
+    gap: 24px;
+    margin-top: 28px;
+  }
+
+  @include respond-to(tablet) {
+    grid-template-columns: 1fr 1fr;
+    gap: 32px 20px;
+  }
+
+  @include respond-to(sm) {
+    gap: 28px;
+    margin-top: 24px;
+  }
+}
+
+.footer__menu {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+
+  @include respond-to(tablet) {
+    order: 1;
+  }
+}
+
+.footer__menu-link {
+  text-transform: uppercase;
+  color: #fff;
+  font-size: 15px;
+  transition: color 0.3s;
+
+  @include respond-to(md) {
+    font-size: 14px;
+  }
+
+  @include respond-to(sm) {
+    font-size: 13px;
+  }
+
+  @include respond-to(xs) {
+    font-size: 12px;
+  }
+
+  &:hover {
+    color: $color-primary;
+  }
+}
+
+.footer__contacts {
+  display: flex;
+  flex-direction: column;
+
+  @include respond-to(tablet) {
+    order: 2;
+  }
+}
+
+.footer__contacts-title {
+  font-size: 15px;
+  text-transform: uppercase;
+  font-weight: 600;
+  color: #fff;
+  margin-bottom: 42px;
+
+  @include respond-to(md) {
+    font-size: 14px;
+    margin-bottom: 32px;
+  }
+
+  @include respond-to(sm) {
+    font-size: 13px;
+    margin-bottom: 20px;
+  }
+
+  @include respond-to(xs) {
+    font-size: 12px;
+  }
+}
+
+.footer__contacts-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+
+  @include respond-to(sm) {
+    gap: 12px;
+  }
+}
+
+.footer__contacts-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  color: #fff;
+  font-size: 15px;
+
+  @include respond-to(md) {
+    font-size: 14px;
+    gap: 12px;
+  }
+
+  @include respond-to(sm) {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 4px;
+    font-size: 13px;
+  }
+
+  @include respond-to(xs) {
+    font-size: 12px;
+  }
+}
+
+.footer__contacts-text {
+  @include respond-to(sm) {
+    color: rgba(255, 255, 255, 0.7);
+  }
+}
+
+.footer__contacts-link {
+  color: #fff;
+  font-size: 15px;
+  transition: color 0.3s;
+  white-space: nowrap;
+
+  @include respond-to(md) {
+    font-size: 14px;
+  }
+
+  @include respond-to(sm) {
+    font-size: 13px;
+    font-weight: 600;
+  }
+
+  @include respond-to(xs) {
+    font-size: 12px;
+  }
+
+  &:hover {
+    color: $color-primary;
+  }
+}
+
+.social {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+
+  @include respond-to(tablet) {
+    order: 3;
+    grid-column: 1 / -1;
+    align-items: center;
+    margin-top: 12px;
+  }
+
+  @include respond-to(sm) {
+    margin-top: 8px;
+  }
+}
+
+.social__title {
+  color: #fff;
+  font-size: 15px;
+  margin-bottom: 22px;
+
+  @include respond-to(md) {
+    font-size: 14px;
+    margin-bottom: 18px;
+  }
+
+  @include respond-to(sm) {
+    font-size: 13px;
+    margin-bottom: 16px;
+  }
+
+  @include respond-to(xs) {
+    font-size: 12px;
+  }
+}
+
+.social__list {
+  display: flex;
+  gap: 20px;
+
+  @include respond-to(md) {
+    gap: 16px;
+  }
+
+  @include respond-to(sm) {
+    gap: 14px;
+  }
+
+  @include respond-to(xs) {
+    gap: 12px;
+  }
+}
+
+.social__item {
+  &:nth-child(1) img {
+    width: 15px;
+    height: 28px;
+
+    @include respond-to(sm) {
+      width: 13px;
+      height: 24px;
+    }
+  }
+  &:nth-child(2) img {
+    width: 22px;
+    height: 22px;
+
+    @include respond-to(sm) {
+      width: 19px;
+      height: 19px;
+    }
+  }
+  &:nth-child(3) img {
+    width: 23px;
+    height: 16px;
+
+    @include respond-to(sm) {
+      width: 20px;
+      height: 14px;
+    }
+  }
+  &:nth-child(4) img {
+    width: 22px;
+    height: 18px;
+
+    @include respond-to(sm) {
+      width: 19px;
+      height: 16px;
+    }
+  }
+}
+
+.social__link {
+  width: 38px;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background-color: $color-primary;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: transform 0.3s;
+  will-change: transform;
+
+  @include respond-to(sm) {
+    width: 34px;
+  }
+
+  @include respond-to(xs) {
+    width: 32px;
+  }
+
+  &:hover {
+    transform: scale(1.1);
+  }
+}

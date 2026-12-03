@@ -1,0 +1,24 @@
+.splide__arrow {
+  width: 28px;
+  height: 28px;
+  @include respond-to(sm) {
+    width: 24px;
+    height: 24px;
+  }
+}
+
+.slider-btn {
+  background-color: transparent;
+}
+
+.slider-btn-prev {
+  top: 20px;
+}
+
+.slider-btn-next {
+  top: 20px;
+}
+
+.slider-btn-icon {
+  font-size: 20px;
+}
